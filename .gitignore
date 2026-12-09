@@ -1,0 +1,4 @@
+
+# grugops: begin — local context threads stay out of git
+**/.grugops/context/*/threads/
+# grugops: end

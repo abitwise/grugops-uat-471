@@ -1,0 +1,481 @@
+{
+  "kitVersion": "3.1.0-rc.2",
+  "grugopsHome": "/tmp/claude-1000/s/759388287154/scratchpad/uat471pr/kithome",
+  "kitRoot": "/tmp/claude-1000/s/759388287154/scratchpad/uat471pr/kithome/agent-factory",
+  "installMode": "copy",
+  "target": "/tmp/claude-1000/s/759388287154/scratchpad/uat471pr/repo",
+  "agents": [
+    "claude"
+  ],
+  "ledger": [
+    {
+      "path": ".claude",
+      "kind": "dir"
+    },
+    {
+      "path": ".claude/agents",
+      "kind": "dir"
+    },
+    {
+      "path": ".claude/agents/grugops-agents-md-scribe.md",
+      "kind": "file",
+      "content": "sha256:c9ac643394049bc8cac20d5def6d801d7e48ec9b4b7296cac8c33c611c147db9;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-architect-design.md",
+      "kind": "file",
+      "content": "sha256:e6b3456f0f34caf17298ef914cee11437b159d3c2cee73bb4f8e19940623ea16;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-ba-pm.md",
+      "kind": "file",
+      "content": "sha256:17c7c1e0f36d8b6fea616761f5ed924c1b3ef1f6997ef88b566cee2effc9127b;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-brownfield-mapper.md",
+      "kind": "file",
+      "content": "sha256:2ff869d2b249b08c2939c75185aadd4b4c2db9978006a9a9392bf9a7aed240bf;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-compliance-officer.md",
+      "kind": "file",
+      "content": "sha256:511b9982430d35b76309760a8ebe6190183c200de29b13467cece31075d97f65;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-consultant-customer.md",
+      "kind": "file",
+      "content": "sha256:8de35590e71ef955ff50832fdcdb0e99869753f8e09f820cfa8e000e436a8d24;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-consultant-dynamic.md",
+      "kind": "file",
+      "content": "sha256:13e53f6dad410ae87472ef2063bbec70b4810b2e77224025eeaaafbd8b194244;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-consultant-finance.md",
+      "kind": "file",
+      "content": "sha256:bb78b6ef6782373d5a1cf3e9e64742f9d419aa435e71d006c5affc50d4e8b537;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-consultant-regulator.md",
+      "kind": "file",
+      "content": "sha256:e6a954f3fba98719751b62ab1d209cc3502cb52a3ebb298c38cb7efcf7240011;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-consultant-risk.md",
+      "kind": "file",
+      "content": "sha256:5fda6d03a2bc35a17f7660071dcf963c99e72ada8c65941db655aef77aa4d7b8;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-consultant.md",
+      "kind": "file",
+      "content": "sha256:d69538ff49f178d2c55d2ae2da83bb42c1a7472590134bdd221a086155473d76;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-designer.md",
+      "kind": "file",
+      "content": "sha256:bec2f05e7ecf0e399a41dacfa101df4ca284bd05f72b210d64dcf342dd14e2e9;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-factory-coach.md",
+      "kind": "file",
+      "content": "sha256:2c832453567594509bc2aaba9afe961079eb2e22f9ec3455a1bab87098683799;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-frontend-ui.md",
+      "kind": "file",
+      "content": "sha256:cdec2f523acb32281bbe8b9b2cb03d867a888ae0f8c1e126b2a676e5e243940f;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-greenfield-mapper.md",
+      "kind": "file",
+      "content": "sha256:68cb25ebb715ee5474dbacf9759ae389117359497fb4da2068b35061e404f979;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-incident-responder.md",
+      "kind": "file",
+      "content": "sha256:32eb9279594cd58aff965e4b3081316aeb8eb6ed44120b2086a0c82fe5c82f37;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-installer.md",
+      "kind": "file",
+      "content": "sha256:ebfcdc5c3a5280d4172538697f0289996fea6e04b306acaece1ec20b9c0644cd;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-orchestrator.md",
+      "kind": "file",
+      "content": "sha256:66e50eeab87cc345da444989ddd6270758ec15c9a887ea27ad3d185f75d08de9;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-qe-e2e.md",
+      "kind": "file",
+      "content": "sha256:c602ca710f04c75958ff1fab0549920ed8effe412799688338d25ae362346ed4;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-release-manager.md",
+      "kind": "file",
+      "content": "sha256:74821748f29043b4d42fe195c7bbf4ff08256b177b8167aa924ddcf66d049b04;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-security-nfr.md",
+      "kind": "file",
+      "content": "sha256:b137459b8bac11d2822cdc6fe5f4e9993d67202cce94af2401e3561604a0da02;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-software-engineer-junior.md",
+      "kind": "file",
+      "content": "sha256:8fb7a91177e60d64722b1d8f64a3ebfae25d4269d2e7f487e23162d872d261ce;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-software-engineer-mid.md",
+      "kind": "file",
+      "content": "sha256:579326725484e8917f3d775e9912e45ca9c35e53ee6711f4389b8a2e058b34a8;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-software-engineer-senior.md",
+      "kind": "file",
+      "content": "sha256:c0444a6d14750e9f3d5f6967cc4b670b805b08add48cbbc31a08a62254722938;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-system-analyst.md",
+      "kind": "file",
+      "content": "sha256:bd09c2324b311587783d6b477435f5fb43d5868ec66bc5d8d29715096b7e5d6b;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-tech-lead.md",
+      "kind": "file",
+      "content": "sha256:d3dee6334e72caa81023408ea47d51c2502f04857448745b437e86df0b9bfb41;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/agents/grugops-uat-planner.md",
+      "kind": "file",
+      "content": "sha256:61209264ed0443b226fa916a5ed6101e5f6f928030602db302dc56a1a8faee23;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/settings.json",
+      "kind": "ask-rules",
+      "added": [
+        "Bash(aws * deploy *)",
+        "Bash(aws * deploy)",
+        "Bash(aws * sync *)",
+        "Bash(aws * sync)",
+        "Bash(aws deploy *)",
+        "Bash(aws sync *)",
+        "Bash(fly * deploy *)",
+        "Bash(fly * deploy)",
+        "Bash(fly deploy *)",
+        "Bash(flyctl * deploy *)",
+        "Bash(flyctl * deploy)",
+        "Bash(flyctl deploy *)",
+        "Bash(gcloud * deploy *)",
+        "Bash(gcloud * deploy)",
+        "Bash(gcloud deploy *)",
+        "Bash(git * push *)",
+        "Bash(git * push)",
+        "Bash(git push *)",
+        "Bash(helm * install *)",
+        "Bash(helm * install)",
+        "Bash(helm * upgrade *)",
+        "Bash(helm * upgrade)",
+        "Bash(helm install *)",
+        "Bash(helm upgrade *)",
+        "Bash(kubectl * apply *)",
+        "Bash(kubectl * apply)",
+        "Bash(kubectl * delete *)",
+        "Bash(kubectl * delete)",
+        "Bash(kubectl * rollout *)",
+        "Bash(kubectl * rollout)",
+        "Bash(kubectl apply *)",
+        "Bash(kubectl delete *)",
+        "Bash(kubectl rollout *)",
+        "Bash(npm * publish *)",
+        "Bash(npm * publish)",
+        "Bash(npm publish *)",
+        "Bash(pnpm * publish *)",
+        "Bash(pnpm * publish)",
+        "Bash(pnpm publish *)",
+        "Bash(serverless * deploy *)",
+        "Bash(serverless * deploy)",
+        "Bash(serverless deploy *)",
+        "Bash(sls * deploy *)",
+        "Bash(sls * deploy)",
+        "Bash(sls deploy *)",
+        "Bash(terraform * apply *)",
+        "Bash(terraform * apply)",
+        "Bash(terraform apply *)",
+        "Bash(vercel *--prod*)",
+        "Bash(yarn * publish *)",
+        "Bash(yarn * publish)",
+        "Bash(yarn publish *)"
+      ],
+      "createdFile": true,
+      "createdPermissions": true,
+      "createdAsk": true,
+      "askContent": "sha256:2126b705d4543485884fe8e0366d324ff4f162ee7544e1edd5726a55514d4132",
+      "fileMode": "0664"
+    },
+    {
+      "path": ".claude/skills",
+      "kind": "dir"
+    },
+    {
+      "path": ".claude/skills/grugops",
+      "kind": "dir"
+    },
+    {
+      "path": ".claude/skills/grugops-gate",
+      "kind": "dir"
+    },
+    {
+      "path": ".claude/skills/grugops-gate/SKILL.md",
+      "kind": "file",
+      "content": "sha256:33b12c0f90e4e68081898ab7bca7211e855ed9602367d16c5db55b0f2ff51635;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/skills/grugops-map",
+      "kind": "dir"
+    },
+    {
+      "path": ".claude/skills/grugops-map/SKILL.md",
+      "kind": "file",
+      "content": "sha256:afcfc22e81e5b87878980e353fabfbd4ea62a99d780032d108755733c5262ac3;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/skills/grugops-plan",
+      "kind": "dir"
+    },
+    {
+      "path": ".claude/skills/grugops-plan/SKILL.md",
+      "kind": "file",
+      "content": "sha256:55278994f8c5cf1056942cda84759fa25fde3ea0219980efdcccf18a88c10821;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/skills/grugops-release",
+      "kind": "dir"
+    },
+    {
+      "path": ".claude/skills/grugops-release/SKILL.md",
+      "kind": "file",
+      "content": "sha256:ae9c2daff784094db3fd3add87db04a0180e0092297b5dbbd86c6bbece10f72f;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/skills/grugops-ticket",
+      "kind": "dir"
+    },
+    {
+      "path": ".claude/skills/grugops-ticket/SKILL.md",
+      "kind": "file",
+      "content": "sha256:f244bac91c7a36505a6ab15f00011f73f31679e8edda2895f4b662adbe53e75d;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/skills/grugops-uat",
+      "kind": "dir"
+    },
+    {
+      "path": ".claude/skills/grugops-uat/SKILL.md",
+      "kind": "file",
+      "content": "sha256:298a152fe3fc8968258418b5e16750ff890dda024a2f2a276a6c7c3bce69e0ff;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".claude/skills/grugops/SKILL.md",
+      "kind": "file",
+      "content": "sha256:35cc02c131362836226f52f1a23fbe73d81bfe8b3ee680e30d2c7baf562e5404;mode=0664",
+      "kit": true
+    },
+    {
+      "path": ".gitignore",
+      "kind": "file",
+      "content": "sha256:08589145c4b92e3e28af162636ff1b4001fe4cbf31bcd215de1f7b3b4da81a86;mode=0664",
+      "kit": false
+    },
+    {
+      "path": ".gitignore",
+      "kind": "block",
+      "block": "sha256:d6e6357c62ad00a66106c2230f0e3022d695e32823cdf5d801c5e6245454ca1d",
+      "separator": "blank-line"
+    },
+    {
+      "path": "AGENTS.md",
+      "kind": "file",
+      "content": "sha256:ca080ca9d4f9de4a636e88ef8378f6859bfeb129bb826661f6ebf6135ba60c5c;mode=0664",
+      "kit": false
+    },
+    {
+      "path": "CLAUDE.md",
+      "kind": "file",
+      "content": "sha256:4a11f807a9dd777aef8bd238b8c61ea0aac42cf39a5fb58236cea5f5a68a082f;mode=0664",
+      "kit": false
+    },
+    {
+      "path": "CLAUDE.md",
+      "kind": "block",
+      "block": "sha256:2f608e1e55b948e35f10287afa8b5855d61781ec1e06d8f0bcae923b2a85d335",
+      "separator": "blank-line"
+    },
+    {
+      "path": "memory-bank",
+      "kind": "dir"
+    },
+    {
+      "path": "memory-bank/50-decisions",
+      "kind": "dir"
+    },
+    {
+      "path": "memory-bank/plans",
+      "kind": "dir"
+    },
+    {
+      "path": "memory-bank/plans/archive",
+      "kind": "dir"
+    },
+    {
+      "path": "memory-bank/plans/build-requests",
+      "kind": "dir"
+    },
+    {
+      "path": "memory-bank/plans/epics",
+      "kind": "dir"
+    },
+    {
+      "path": "memory-bank/plans/features",
+      "kind": "dir"
+    },
+    {
+      "path": "memory-bank/plans/nfr",
+      "kind": "dir"
+    },
+    {
+      "path": "memory-bank/plans/releases",
+      "kind": "dir"
+    },
+    {
+      "path": "memory-bank/plans/sprints",
+      "kind": "dir"
+    },
+    {
+      "path": "memory-bank/plans/tickets",
+      "kind": "dir"
+    },
+    {
+      "path": "memory-bank/plans/traceability",
+      "kind": "dir"
+    },
+    {
+      "path": "memory-bank/plans/uat",
+      "kind": "dir"
+    },
+    {
+      "path": "tools",
+      "kind": "dir"
+    },
+    {
+      "path": "tools/grugops",
+      "kind": "dir"
+    },
+    {
+      "path": "tools/grugops/LICENSE",
+      "kind": "file",
+      "content": "sha256:b148dd0b0d4d5beaa2fd7cc6f1f9e8d6062a773089a12d37530e69025c78117e;mode=0664",
+      "kit": false
+    },
+    {
+      "path": "tools/grugops/claim.js",
+      "kind": "file",
+      "content": "sha256:ba298dc9ee5724b0f7e70f6b0fdc651f68206501930fb145ee131c79b6e5228c;mode=0664",
+      "kit": false
+    },
+    {
+      "path": "tools/grugops/host-protection.js",
+      "kind": "file",
+      "content": "sha256:768a792b8312d38fe293eddaf4a9d34bac9231e71d53cad73e77abe4a2ced4a7;mode=0664",
+      "kit": false
+    },
+    {
+      "path": "tools/grugops/note.js",
+      "kind": "file",
+      "content": "sha256:07ff6b3634a05ef5914a1f7cc28f0555d408f00803ff92cd5a935f0e9f71e67e;mode=0664",
+      "kit": false
+    },
+    {
+      "path": "tools/grugops/package.json",
+      "kind": "file",
+      "content": "sha256:1239d4d885dcad42201a27ed9324f8f0f760b78700d8db9ced39a511cffe7eae;mode=0664",
+      "kit": false
+    },
+    {
+      "path": "tools/grugops/reference-check.js",
+      "kind": "file",
+      "content": "sha256:1a68b0d01f08f73dbd4580e7de1d4dedb1b85d9ca8895401719d651445e118db;mode=0664",
+      "kit": false
+    },
+    {
+      "path": "tools/grugops/skip-integrity.js",
+      "kind": "file",
+      "content": "sha256:5147e79d1187bb71fcf597a59a9c67425eb24343232ecd0acd45a862a3be6c0c;mode=0664",
+      "kit": false
+    },
+    {
+      "path": "tools/grugops/state-check.js",
+      "kind": "file",
+      "content": "sha256:829dc92288918c8257cc17313c061fc78ded90e8fe81e893c8cabd55382436ee;mode=0664",
+      "kit": false
+    },
+    {
+      "path": "tools/grugops/state-roll.js",
+      "kind": "file",
+      "content": "sha256:bdc20c18d73fc4222ea5547d252803dd1b000e2227d325fd2513076b414ff3a2;mode=0664",
+      "kit": false
+    },
+    {
+      "path": "tools/grugops/trace-render.js",
+      "kind": "file",
+      "content": "sha256:4cd5eca96887a08590ccc44cc7430ae5972e5f2993a1fb873a6a80e2be22b33b;mode=0664",
+      "kit": false
+    },
+    {
+      "path": "tools/grugops/uat-spec-integrity.js",
+      "kind": "file",
+      "content": "sha256:2d27e72decec2f4a0c659a48f19803a9ce1632a1e619daddfd6d6856f6346cd8;mode=0664",
+      "kit": false
+    },
+    {
+      "path": "tools/grugops/upstream.js",
+      "kind": "file",
+      "content": "sha256:ac3a0ce8f46a9deab70f38e4c6a42ad1e799ab2ed7e0933e07c1321fcea5f7bc;mode=0664",
+      "kit": false
+    }
+  ]
+}
