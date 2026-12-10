@@ -3,4 +3,3 @@
 
 | task | by | agent | level | since |
 | --- | --- | --- | --- | --- |
-| abc-001-pr | grugops-software-engineer-junior | grugops-software-engineer-junior | junior | 2026-12-10T17:46:18.957Z |
