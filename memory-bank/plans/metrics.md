@@ -1,5 +1,5 @@
 # Metrics
-_Updated: <date>_
+_Updated: 2026-12-10_
 
 <!--
   FORMAT — read before you fill values. (clear voice; this is a technical file, not a role prompt.)
@@ -15,11 +15,11 @@ _Updated: <date>_
 | Metric | Meaning | Value | Period |
 |--------|---------|-------|--------|
 | Throughput | tickets reaching Done per period | | |
-| Cycle time | Ready for Dev -> Done, median | | |
+| Cycle time | Ready for Dev -> Done, median | none yet (no ticket Done) | 2026-12-10 |
 | Lead time | Backlog -> Done, median | | |
-| WIP | average tickets in flight | | |
+| WIP | average tickets in flight | 1 | 2026-12-10 |
 | Blocked time | total/median time in Blocked | | |
 | Rework rate | tickets bounced back a column (e.g. Review -> Development) | | |
-| Gate pass rate | first-pass PASS at quality + security gates | | |
+| Gate pass rate | first-pass PASS at quality + security gates | 1/1 (ABC-001) | 2026-12-10 |
 | Escaped defects | bugs found in UAT or prod that tests missed | | |
 | Velocity | (scrum) size points per sprint | | |
