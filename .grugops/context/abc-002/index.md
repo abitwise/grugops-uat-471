@@ -16,6 +16,8 @@
 | 2026-12-10T22:01:19.262Z | observation | qe-e2e | high |  | QE result: PASS. Code commit c01916a78a22bd470f7c962bcd5f4ac86c0c3428. Tested on branch tip 33339485926fdd492f7a45bb1414c9d369a16a8f, where mul.js, test.js, add.js, sub.js and package.json are unchanged from c01916a. |
 | 2026-12-10T22:01:19.302Z | observation | qe-e2e | high |  | QE commands and results as they ran. Local Node v26.12.1, scratch clone at 33339485926fdd492f7a45bb1414c9d369a16a8f (code equal to c01916a). |
 | 2026-12-10T22:01:26.515Z | observation | qe-e2e | high |  | Corrects 20261210T220119Z-qe-e2e-observation-5fc889c9, which said one check where two are needed. |
+| 2026-12-10T22:02:17.184Z | observation | orchestrator | high |  | host-protection for ABC-002 (Workflow 05 step 3), run read-only from the repository root: exit 1. Repository abitwise/grugops-uat-471. Unprotected branch: main. Ruleset 29213283 applies a pull_request rule, but dismiss_stale_reviews_on_push and require_last_push_approval are false, and no classic branch protection exists, so the check cannot show protection or judge bypass. The git host does not enforce review before merge on main. A human confirms the host protection. Production environment not checked (UNKNOWN - verify by design, 33.1 D-31). This does not change the terminal result on its own. |
+| 2026-12-10T22:02:17.235Z | observation | orchestrator | high |  | READY_FOR_HUMAN_REVIEW |
 
 ## Superseded (history)
 
