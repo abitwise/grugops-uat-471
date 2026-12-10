@@ -22,6 +22,7 @@
 | 2026-12-10T17:32:36.886Z | observation | qe-e2e | high |  | AWAITING_HUMAN_MERGE |
 | 2026-12-10T17:46:18.828Z | decision | orchestrator | high |  | The human in this session decided how to continue ABC-001: keep ruleset 29213283 (main-branch-rules) enabled and use the branch instead of pushing main first. Their own git push origin main was refused by the host (GH013, required status check "test" is expected). |
 | 2026-12-10T17:49:00.209Z | observation | software-engineer | high |  | Workflow 04 step 5, queue task abc-001-pr (adapter grugops-software-engineer-junior). Stopped at the pull request. |
+| 2026-12-10T17:49:27.723Z | observation | orchestrator | high |  | AWAITING_HUMAN_MERGE. Missing Workflow 05 step 8 check: the pull request. The working branch is on the host, and gh pr create --base main was refused because main does not exist there. The board row owner is named human again. A human creates main on the host and makes it the default branch; then new queue tasks open the pull request and run step 8 from its first check. No code changed, so S stays 3603d753a919a264bd3da2669a2ef02c3a9eba90. |
 
 ## Superseded (history)
 
