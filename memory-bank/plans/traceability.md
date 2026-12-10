@@ -5,3 +5,4 @@ Each line links one ticket's trace file. tools/grugops/trace-render.js renders t
 
 | Ticket | Trace |
 | --- | --- |
+| ABC-001 | [ABC-001](traceability/ABC-001.md) |
