@@ -20,6 +20,7 @@
 | 2026-12-10T17:31:33.952Z | observation | software-engineer | high |  | Not checked: CI and Node 22 (no pull request exists, so the workflow has not run), coverage percentage (no command in AGENTS.md), and the remote and its branch protection, which this review did not query. The review pass on 3603d753a919a264bd3da2669a2ef02c3a9eba90 does not meet the pull request checks of Workflow 05 step 8. |
 | 2026-12-10T17:31:55.667Z | decision | orchestrator | high |  | Landing dispatch for ABC-001: Workflow 05 steps 7 and 8, queue task abc-001-land, adapter grugops-qe-e2e, which owns the In Review exit because no Security/NFR review is triggered. |
 | 2026-12-10T17:32:36.886Z | observation | qe-e2e | high |  | AWAITING_HUMAN_MERGE |
+| 2026-12-10T17:46:18.828Z | decision | orchestrator | high |  | The human in this session decided how to continue ABC-001: keep ruleset 29213283 (main-branch-rules) enabled and use the branch instead of pushing main first. Their own git push origin main was refused by the host (GH013, required status check "test" is expected). |
 
 ## Superseded (history)
 
