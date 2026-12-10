@@ -13,3 +13,12 @@
 | 2026-12-10T21:44:56.153Z | observation | software-engineer | high |  | Pointer to the work: branch grugops/ticket-to-pr-ABC-002, commit c01916a, pushed to origin. Files: mul.js (new) and test.js (two checks added). Tests: test.js, run by npm test. An artifact-ref was refused here: it needs gate_run and content_hash from a Section 14 gate verdict, which this run does not hold, so the pointer is recorded as this observation instead. |
 | 2026-12-10T21:45:01.002Z | observation | software-engineer | high |  | Not checked: the QE/E2E outer acceptance run, the agent code review and the landing (Workflow 05 steps 6 to 8) are left to the In Review exit. Pre-existing, flagged and not changed: package.json has no files key, so npm pack ships the .grugops and memory-bank state folders too. |
 | 2026-12-10T21:53:03.784Z | observation | software-engineer | high |  | Pull request opened: https://github.com/abitwise/grugops-uat-471/pull/2, base main, head grugops/ticket-to-pr-ABC-002. Not merged here. The ticket is in In Review for QE/E2E. |
+| 2026-12-10T22:01:19.262Z | observation | qe-e2e | high |  | QE result: PASS. Code commit c01916a78a22bd470f7c962bcd5f4ac86c0c3428. Tested on branch tip 33339485926fdd492f7a45bb1414c9d369a16a8f, where mul.js, test.js, add.js, sub.js and package.json are unchanged from c01916a. |
+| 2026-12-10T22:01:19.302Z | observation | qe-e2e | high |  | QE commands and results as they ran. Local Node v26.12.1, scratch clone at 33339485926fdd492f7a45bb1414c9d369a16a8f (code equal to c01916a). |
+| 2026-12-10T22:01:26.515Z | observation | qe-e2e | high |  | Corrects 20261210T220119Z-qe-e2e-observation-5fc889c9, which said one check where two are needed. |
+
+## Superseded (history)
+
+| at | kind | by | superseded-by | note |
+| --- | --- | --- | --- | --- |
+| 2026-12-10T22:01:19.345Z | observation | qe-e2e | 20261210T220126Z-qe-e2e-observation-0f063902 | Gaps and regression risks left after QE. None blocks the ticket; each is named so a reviewer or human can decide. |
