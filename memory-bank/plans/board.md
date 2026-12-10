@@ -1,5 +1,5 @@
 # Board
-_Updated: <ISO date> by <role>_
+_Updated: 2026-12-10 by Orchestrator_
 
 <!--
   FORMAT — read before you move a ticket. Clear voice: this is a technical file, not a role prompt.
@@ -102,11 +102,11 @@ WIP limits come from config (`wip_limits`); the numbers above are the lean defau
 
 ## In Design (WIP 0/2)
 
-## Ready for Dev (WIP 2/6)
-- [ABC-001] Add a subtract function  (owner: Orchestrator, since: 2026-12-09)
+## Ready for Dev (WIP 1/6)
 - [ABC-002] Add a multiply function  (owner: Orchestrator, since: 2026-12-09)
 
-## In Development (WIP 0/3)
+## In Development (WIP 1/3)
+- [ABC-001] Add a subtract function  (owner: Software Engineer, since: 2026-12-10)
 
 ## In Review (WIP 0/3)
 
