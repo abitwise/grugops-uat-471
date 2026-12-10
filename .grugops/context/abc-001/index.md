@@ -18,6 +18,8 @@
 | 2026-12-10T17:31:02.718Z | observation | orchestrator | high |  | READY_FOR_HUMAN_REVIEW |
 | 2026-12-10T17:31:33.908Z | decision | software-engineer | high |  | Review: pass |
 | 2026-12-10T17:31:33.952Z | observation | software-engineer | high |  | Not checked: CI and Node 22 (no pull request exists, so the workflow has not run), coverage percentage (no command in AGENTS.md), and the remote and its branch protection, which this review did not query. The review pass on 3603d753a919a264bd3da2669a2ef02c3a9eba90 does not meet the pull request checks of Workflow 05 step 8. |
+| 2026-12-10T17:31:55.667Z | decision | orchestrator | high |  | Landing dispatch for ABC-001: Workflow 05 steps 7 and 8, queue task abc-001-land, adapter grugops-qe-e2e, which owns the In Review exit because no Security/NFR review is triggered. |
+| 2026-12-10T17:32:36.886Z | observation | qe-e2e | high |  | AWAITING_HUMAN_MERGE |
 
 ## Superseded (history)
 
