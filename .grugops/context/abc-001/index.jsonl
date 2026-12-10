@@ -11,3 +11,5 @@
 {"id":"20261210T173025Z-qe-e2e-observation-435dddd2","kind":"observation","by":"qe-e2e","at":"2026-12-10T17:30:25.253Z","verified_by":"","confidence":"high","refs":["ABC-001","test.js","sub.js"],"supersedes":null}
 {"id":"20261210T173025Z-qe-e2e-observation-ec4a69d1","kind":"observation","by":"qe-e2e","at":"2026-12-10T17:30:25.301Z","verified_by":"","confidence":"high","refs":["ABC-001","test.js","sub.js"],"supersedes":null}
 {"id":"20261210T173102Z-orchestrator-observation-028fa88b","kind":"observation","by":"orchestrator","at":"2026-12-10T17:31:02.718Z","verified_by":"","confidence":"high","refs":["ABC-001","sub.js","test.js"],"supersedes":"20261210T172927Z-orchestrator-observation-2bbb30e0"}
+{"id":"20261210T173133Z-software-engineer-decision-88d6fddb","kind":"decision","by":"software-engineer","at":"2026-12-10T17:31:33.908Z","verified_by":"","confidence":"high","refs":["ABC-001","sub.js","test.js"],"supersedes":null}
+{"id":"20261210T173133Z-software-engineer-observation-b9de80c7","kind":"observation","by":"software-engineer","at":"2026-12-10T17:31:33.952Z","verified_by":"","confidence":"high","refs":["ABC-001"],"supersedes":null}
