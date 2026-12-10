@@ -107,12 +107,12 @@ WIP limits come from config (`wip_limits`); the numbers above are the lean defau
 
 ## In Development (WIP 0/3)
 
-## In Review (WIP 1/3)
-- [ABC-001] Add a subtract function  (owner: Software Engineer, since: 2026-12-10)
+## In Review (WIP 0/3)
 
 ## In Security/NFR (WIP 0/2)
 
-## Ready for UAT (WIP 0/4)
+## Ready for UAT (WIP 1/4)
+- [ABC-001] Add a subtract function  (owner: UAT Planner, since: 2026-12-10)
 
 ## In UAT (WIP 0/4)
 
