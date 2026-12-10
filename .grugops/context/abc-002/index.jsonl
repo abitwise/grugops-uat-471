@@ -1,0 +1,2 @@
+{"id":"20261210T214030Z-orchestrator-decision-af6d48bc","kind":"decision","by":"orchestrator","at":"2026-12-10T21:40:30.868Z","verified_by":"","confidence":"high","refs":["ABC-002","memory-bank/plans/tickets/ABC-002.md"],"supersedes":null}
+{"id":"20261210T214129Z-tech-lead-decision-76ecddb3","kind":"decision","by":"tech-lead","at":"2026-12-10T21:41:29.907Z","verified_by":"","confidence":"high","refs":["ABC-002","memory-bank/plans/tickets/ABC-002.md","mul.js","test.js"],"supersedes":null}
