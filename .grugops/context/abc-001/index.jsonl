@@ -4,3 +4,4 @@
 {"id":"20261210T172455Z-software-engineer-decision-2ba23421","kind":"decision","by":"software-engineer","at":"2026-12-10T17:24:55.294Z","verified_by":"","confidence":"high","refs":["ABC-001","20261210T172310Z-tech-lead-decision-f0348a8f"],"supersedes":null}
 {"id":"20261210T172455Z-software-engineer-observation-86552ec1","kind":"observation","by":"software-engineer","at":"2026-12-10T17:24:55.342Z","verified_by":"","confidence":"high","refs":["ABC-001","sub.js","test.js"],"supersedes":null}
 {"id":"20261210T172455Z-software-engineer-observation-24617d25","kind":"observation","by":"software-engineer","at":"2026-12-10T17:24:55.396Z","verified_by":"","confidence":"high","refs":["ABC-001","sub.js","test.js"],"supersedes":null}
+{"id":"20261210T172715Z-software-engineer-observation-62faf149","kind":"observation","by":"software-engineer","at":"2026-12-10T17:27:15.118Z","verified_by":"","confidence":"high","refs":["ABC-001","sub.js","test.js"],"supersedes":null}
