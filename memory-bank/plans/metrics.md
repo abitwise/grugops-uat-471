@@ -20,6 +20,6 @@ _Updated: 2026-12-10_
 | WIP | average tickets in flight | 1 | 2026-12-10 |
 | Blocked time | total/median time in Blocked | | |
 | Rework rate | tickets bounced back a column (e.g. Review -> Development) | | |
-| Gate pass rate | first-pass PASS at quality + security gates | 1/1 (ABC-001) | 2026-12-10 |
+| Gate pass rate | first-pass PASS at quality + security gates | 2/2 (ABC-001, ABC-002) | 2026-12-10 |
 | Escaped defects | bugs found in UAT or prod that tests missed | | |
 | Velocity | (scrum) size points per sprint | | |
