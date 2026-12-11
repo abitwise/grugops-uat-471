@@ -102,8 +102,9 @@ WIP limits come from config (`wip_limits`); the numbers above are the lean defau
 
 ## In Design (WIP 0/2)
 
-## Ready for Dev (WIP 1/6)
+## Ready for Dev (WIP 2/6)
 - [ABC-002] Add a multiply function  (owner: Orchestrator, since: 2026-12-09)
+- [ABC-003] Add a divide function  (owner: Orchestrator, since: 2026-12-11)
 
 ## In Development (WIP 0/3)
 
