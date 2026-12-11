@@ -1,0 +1,2 @@
+{"id":"20261211T200350Z-orchestrator-decision-195a4994","kind":"decision","by":"orchestrator","at":"2026-12-11T20:03:50.879Z","verified_by":"","confidence":"high","refs":["ABC-003","memory-bank/plans/tickets/ABC-003.md"],"supersedes":null}
+{"id":"20261211T200457Z-tech-lead-decision-93d95924","kind":"decision","by":"tech-lead","at":"2026-12-11T20:04:57.027Z","verified_by":"","confidence":"high","refs":["ABC-003","memory-bank/plans/tickets/ABC-003.md","div.js","test.js","20261211T200350Z-orchestrator-decision-195a4994"],"supersedes":null}
