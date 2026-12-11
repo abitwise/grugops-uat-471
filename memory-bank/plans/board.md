@@ -112,7 +112,7 @@ WIP limits come from config (`wip_limits`); the numbers above are the lean defau
 
 ## Ready for UAT (WIP 2/4)
 - [ABC-001] Add a subtract function  (owner: UAT Planner, since: 2026-12-10)
-- [ABC-002] Add a multiply function  (owner: UAT Planner, since: 2026-12-10)
+- [ABC-002] Add a multiply function  (owner: named human, since: 2026-12-10)
 
 ## In UAT (WIP 0/4)
 
